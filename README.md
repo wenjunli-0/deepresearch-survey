@@ -237,6 +237,7 @@ Comprehensive evaluation frameworks for holistic, tool-interactive assessment of
 | Benchmarking Retrieval-Augmented Generation in Multi-Modal Contexts | [arXiv](https://arxiv.org/pdf/2502.17297) | [GitHub](https://github.com/NEUIR/M2RAG) |
 | MM-BrowseComp: A Comprehensive Benchmark for Multimodal Browsing Agents | [arXiv](https://arxiv.org/pdf/2508.13186) | [GitHub](https://github.com/MMBrowseComp/MM-BrowseComp) |
 | OmniBench: Towards The Future of Universal Omni-Language Models | [arXiv](https://arxiv.org/pdf/2409.15272) | [GitHub](https://github.com/multimodal-art-projection/OmniBench) |
+| Over-Searching in Search-Augmented Large Language Models (OverSearchQA) | [arXiv](https://arxiv.org/pdf/2601.05503) | [GitHub](https://github.com/ruoyuxie/OversearchQA) |
 
 ### Long-Form Text Benchmarks
 
